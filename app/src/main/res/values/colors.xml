@@ -1,0 +1,19 @@
+<?xml version="1.0" encoding="utf-8"?>
+<resources>
+    <color name="black">#FF000000</color>
+    <color name="white">#FFFFFFFF</color>
+    
+    <!-- Paleta de colores moderna y vibrante -->
+    <color name="primary">#6C5CE7</color>
+    <color name="primary_dark">#5A4FCF</color>
+    <color name="accent">#00D2D3</color>
+    <color name="background">#F8F9FA</color>
+    <color name="card_background">#FFFFFF</color>
+    <color name="text_primary">#2D3436</color>
+    <color name="text_secondary">#636E72</color>
+    <color name="divider">#DFE6E9</color>
+    <color name="success">#00B894</color>
+    <color name="error">#D63031</color>
+    <color name="warning">#FDCB6E</color>
+    <color name="info">#74B9FF</color>
+</resources>
